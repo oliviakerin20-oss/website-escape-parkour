@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Escape Parkour</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      color: #fff;
+      min-height: 100dvh;
+      
+      background: 
+        linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.75)),
+        url("ba.png") center/cover fixed no-repeat;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(0,0,0,.4);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+    .brand {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 16px 4px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo {
+      width: 40px; height: 40px;
+      border-radius: 12px;
+      background: rgba(255,255,255,.15);
+      display: grid; place-items: center;
+      font-weight: 700;
+    }
+    .title {
+      font-size: 18px;
+      letter-spacing: .5px;
+      margin: 0;
+    }
+    marquee {
+      display: block;
+      padding: 6px 0;
+      color: #ffd166;
+      font-weight: 600;
+      border-top: 1px dashed rgba(255,255,255,.2);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 24px auto;
+      padding: 0 16px 48px;
+    }
+
+    .hero {
+      display: grid;
+      gap: 14px;
+      align-items: center;
+      grid-template-columns: 1fr;
+      margin-top: 14px;
+    }
+    .hero-text {
+      background: rgba(0,0,0,.35);
+      border: 1px solid rgba(255,255,255,.12);
+      padding: 16px;
+      border-radius: 16px;
+      line-height: 1.6;
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4vw, 36px);
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: #0b0b0b;
+      background: #06d6a0;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      transition: transform .15s ease, opacity .15s ease;
+    }
+    .cta:hover { transform: translateY(-1px); opacity: .95; }
+
+    .gallery {
+      display: grid;
+      gap: 16px;
+      margin-top: 18px;
+      grid-template-columns: 1fr;
+    }
+    .card {
+      background: rgba(0,0,0,.35);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    .media {
+      width: 100%;
+      display: block;
+    }
+    .caption {
+      padding: 10px 12px;
+      font-size: 14px;
+      color: #e8e8e8;
+      border-top: 1px solid rgba(255,255,255,.08);
+    }
+
+    @media (min-width: 820px) {
+      .hero { grid-template-columns: 1.2fr .8fr; }
+      .gallery { grid-template-columns: 1fr 1fr 1fr; }
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px 12px 36px;
+      color: #cfcfcf;
+      font-size: 13px;
+    }
+    a.inline {
+      color: #8ce0ff;
+    }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  justify-items: center;
+  align-items: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 400px;
+}
+
+.media {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+}
+
+.caption {
+  text-align: center;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* Trailer di tengah dua kolom */
+.trailer {
+  grid-column: span 2;
+  justify-self: center;
+}
+
+/* Tombol baru di tengah halaman */
+.cta-center {
+  display: flex;
+  justify-content: center;
+  margin-right:1000px;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true">EP</div>
+      <p class="title"><b>ESCAPE PARKOUR — Lari, Lompat, Menangkan!</b></p>
+    </div>
+    <marquee behavior="scroll" direction="left" scrollamount="6" aria-label="pengumuman">
+      Ayo download dan mainkan game parkour seru. Escape Parkour adalah game parkour yang banyak digemari oleh anak-anak.     
+      &nbsp;&nbsp;•&nbsp;&nbsp; Download update terbaru untuk kontrol yang lebih halus!
+      &nbsp;&nbsp;•&nbsp;&nbsp; Cek leaderboard global sekarang!
+    </marquee>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Sensasi Parkour Sejati di Roblox</h1>
+        <p>
+          <strong>Escape Parkour</strong> Escape Parkour merupakan game petualangan yang dimana setiap level nya memiliki tantangan yang berbeda. Setiap lompatan terasa penting, dan berhasil mencapai garis akhir memberikan kesenangan karena berhasil telah menyelesaikan level tersebut.
+        <br><br>
+        <strong>Empat Level Abstrak</strong>
+<br>
+Hal yang membuat Escape Parkour menonjol adalah variasi peta yang disuguhkan.
+ Level pertama, variasi dari kursi, meja, rak buku, membawa pemain ke lanskap fantasi yang dipenuhi benda benda melayang. 
+<br><br>
+Peta kedua, variasi tangga , dimana tangga tersebut memiliki bentuk yang berbeda-beda. Keduanya memiliki bentuk yang abstrak dan tidak membosankan.
+<br><br>
+Peta ketiga, variasi platform melayang acak, pemain harus melompat di antara balok-balok udara dengan presisi tinggi.
+<br><br>
+Peta keempat, variasi deretan platform kecil. Peta ini menuntut fokus dan kontrol lompatan presisi di antara platform kecil dalam ruang.
+<br><br>
+Secara keseluruhan, <strong>Escape Parkour</strong> adalah game yang wajib dicoba bagi penggemar parkour dan petualangan di Roblox. Desain level yang cerdas, visual yang memanjakan mata, dan tantangan yang memuaskan membuatnya menjadi salah satu game terbaik di genrenya.
+        </p>
+        <a class="cta" href="https://www.roblox.com/share?code=e51ee325aa587a48b9b165ca9b06e17c&type=ExperienceDetails&stamp=1762784530343" target="_blank" rel="noopener">
+          Mainkan Sekarang
+        </a>
+              <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdsl3ciBuXq7AwaM2_aiVa6_JTjg46dnsTXrTpsVx_mkws7Dg/viewform?usp=header" target="_blank" rel="noopener"class="cta-center">
+        Ulasan
+      </a>
+      </div>
+
+      <figure class="card" style="margin:0;">
+        <img class="media" src="poster.png" alt="Poster karakter melompat di atap kota" />
+      </figure>
+    </section>
+
+
+<section class="gallery" aria-label="galeri promosi">
+  <figure class="card">
+    <img class="media" src="map 1.jpg" alt="Tangkapan layar level atap gedung dengan rintangan" />
+    <figcaption class="caption">Level 1: climb the furniture</figcaption>
+  </figure>
+
+  <figure class="card">
+    <img class="media" src="map2.jpg" alt="Tangkapan layar level lorong industri dengan pipa dan rail" />
+    <figcaption class="caption">Level 2: go up the stairs</figcaption>
+  </figure>
+
+  <figure class="card trailer">
+    <video class="media" controls preload="metadata" poster="thumb-trailer.jpg">
+      <source src="roblok.mp4" type="video/mp4">
+      Browser kamu tidak mendukung video HTML5. Silakan unduh videonya.
+    </video>
+    <figcaption class="caption">Trailer singkat: rasakan kecepatan & flow parkour.</figcaption>
+  </figure>
+
+  <figure class="card">
+    <img class="media" src="MAP 3.jpg" alt="Tangkapan layar level atap gedung dengan rintangan" />
+    <figcaption class="caption">Level 3: Leap through the clouds</figcaption>
+  </figure>
+
+  <figure class="card">
+    <img class="media" src="MAP 4.jpg" alt="Tangkapan layar level lorong industri dengan pipa dan rail" />
+    <figcaption class="caption">Level 4: Chase the light</figcaption>
+  </figure>
+</section>
+
+  </main>
+
+  <footer>
+   @2025 Escape Parkour. Semua Hak Cipta Dilindungi.
+  </footer>
+
+</body>
+</html>
